@@ -14,9 +14,16 @@ echo "$1 <$1>";
 
 
 ram
+<<<<<<< HEAD
 Jsree
 medhasree
 nanna
 amma
 anna
 penanan
+=======
+jaysree
+
+naann
+
+>>>>>>> feature1
